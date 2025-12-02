@@ -1,0 +1,22 @@
+# 🧠 Master Prompts Library
+
+Repositório dedicado à engenharia de prompt avançada para maximizar resultados em LLMs.
+
+## 📂 Categorias
+
+### 1. Chain of Thought (Cadeia de Pensamento)
+**Objetivo:** Forçar a IA a raciocinar passo a passo antes de responder.
+**Prompt:**
+> "Eu quero que você atue como um Arquiteto de Software Sênior. Antes de me dar a resposta final sobre a estrutura do banco de dados, pense passo a passo:
+> 1. Analise os requisitos de escalabilidade.
+> 2. Avalie os prós e contras de SQL vs NoSQL para este caso.
+> 3. Só então apresente a solução recomendada."
+
+### 2. Few-Shot Learning (Aprendizado com Exemplos)
+**Objetivo:** Ensinar um padrão de resposta específico.
+**Prompt:**
+> "Classifique o sentimento das frases abaixo como: [Positivo], [Negativo] ou [Neutro].
+> Exemplo 1: 'O app é rápido, mas trava muito.' -> [Negativo]
+> Exemplo 2: 'A entrega foi feita antes do prazo.' -> [Positivo]
+> 
+> Agora classifique: 'A interface é bonita, porém difícil de achar o botão de sair.'"
